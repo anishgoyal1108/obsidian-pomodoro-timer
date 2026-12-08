@@ -1,3 +1,15 @@
+## This fork
+
+Upstream has had no commits since June 2024. This branch is upstream 1.2.3 plus [pull request #75](https://github.com/eatgrass/obsidian-pomodoro-timer/pull/75) by mdnance, which was never merged. It adds one command, **Quick Start Selected Task**: put the cursor on a task line and run it, and the plugin logs whatever timer was running, pins that task and starts a pomodoro for it. Bind it to a hotkey. I have been running this build since June 2025.
+
+To install, copy `main.js`, `manifest.json` and `styles.css` from the [latest release](https://github.com/anishgoyal1108/obsidian-pomodoro-timer/releases/latest) into `.obsidian/plugins/pomodoro-timer/` in your vault and reload Obsidian. The version is 1.2.4 so that Obsidian does not offer upstream's 1.2.3 as an update.
+
+To build it yourself: `npm install --no-package-lock && node esbuild.config.mjs production`. The lockfile is upstream's and points at sources that current npm refuses by default. `npm run build` also runs `tsc`, which reports two type errors in `src/utils.ts` with today's dependency versions; upstream's master has the same two.
+
+Upstream's README follows.
+
+---
+
 <h1 align="center">Pomodoro Timer for Obsidian</h1>
 
 ![image](https://github.com/eatgrass/obsidian-pomodoro-timer/assets/2351076/f2f4f339-ba66-423f-b6a5-79fe91e13ef0)
